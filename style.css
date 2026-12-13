@@ -131,6 +131,27 @@ body {
     text-decoration: underline;
 }
 
+.games-frame {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 60px);
+    z-index: 80;
+    background: #000;
+}
+
+.games-frame.hidden {
+    display: none;
+}
+
+.games-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
 @media (max-width: 600px) {
     .top-bar {
         padding: 0 1rem;
